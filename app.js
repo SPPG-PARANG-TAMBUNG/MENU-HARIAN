@@ -133,7 +133,9 @@
           ? `${n} memadukan sawi putih, jagung, dan kembang kol yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
           : has(n, "tumis wortel kol")
             ? `${n} memadukan wortel dan kol yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
-            : has(n, "tumis wortel pakcoy")
+            : has(n, "tumis labu siam kacang panjang")
+              ? `${n} memadukan labu siam dan kacang panjang sebagai sumber serat, vitamin, serta mineral untuk melengkapi menu harian.`
+              : has(n, "tumis wortel pakcoy")
             ? `${n} memadukan wortel dan pakcoy yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
             : `${n} sebagai sumber serat pangan, vitamin, dan mineral untuk mendukung pencernaan serta menjaga daya tahan tubuh.`,
     },
@@ -167,7 +169,9 @@
             ? `${n} menggunakan tahu sebagai sumber protein nabati yang membantu melengkapi kebutuhan protein harian.`
             : has(n, "oseng oseng tahu")
               ? `${n} menggunakan tahu sebagai sumber protein nabati, diolah dengan cara dioseng sebagai pelengkap lauk harian.`
-              : has(n, "tahu crispy")
+              : has(n, "tahu goreng tumis kecap")
+                ? `${n} menggunakan tahu sebagai sumber protein nabati, dipadukan dengan tumisan kecap sebagai pelengkap cita rasa.`
+                : has(n, "tahu crispy")
             ? `${n} menggunakan tahu sebagai sumber protein nabati, dengan tekstur crispy sebagai pelengkap sajian.`
             : has(n, "tahu sambal tomat")
               ? `${n} menggunakan tahu sebagai sumber protein nabati, dengan sambal tomat sebagai pelengkap cita rasa.`
@@ -189,7 +193,9 @@
       tag: "Lauk utama",
       kicker: "Lauk utama · Protein hewani",
       getDesc: (n) =>
-        has(n, "udang tumis bawang putih")
+        has(n, "udang crispy")
+          ? `${n} menyediakan protein hewani dari udang dengan lapisan crispy sebagai variasi tekstur sajian.`
+          : has(n, "udang tumis bawang putih")
           ? `${n} menyediakan protein hewani dari udang, dengan tumisan bawang putih sebagai pelengkap cita rasa.`
           : has(n, "bakso ayam pedas manis")
             ? `${n} menyediakan protein hewani dari ayam, dengan bumbu pedas manis sebagai pelengkap cita rasa.`
