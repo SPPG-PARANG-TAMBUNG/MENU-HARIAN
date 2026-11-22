@@ -131,7 +131,9 @@
       getDesc: (n) =>
         has(n, "tumis sawi putih jagung kembang kol")
           ? `${n} memadukan sawi putih, jagung, dan kembang kol yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
-          : has(n, "tumis wortel kol")
+          : has(n, "cah sawi putih wortel")
+            ? `${n} memadukan sawi putih dan wortel sebagai sumber serat, vitamin, serta mineral.`
+            : has(n, "tumis wortel kol")
             ? `${n} memadukan wortel dan kol yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
             : has(n, "tumis labu siam kacang panjang")
               ? `${n} memadukan labu siam dan kacang panjang sebagai sumber serat, vitamin, serta mineral untuk melengkapi menu harian.`
@@ -163,7 +165,9 @@
       tag: "Nabati",
       kicker: "Lauk protein nabati",
       getDesc: (n) =>
-        has(n, "tempe balado")
+        has(n, "tempe rica rica kemangi")
+          ? `${n} menggunakan tempe sebagai sumber protein nabati, dipadukan dengan bumbu rica-rica dan kemangi.`
+          : has(n, "tempe balado")
           ? `${n} menggunakan tempe sebagai sumber protein nabati, dengan bumbu balado sebagai pelengkap cita rasa.`
           : has(n, "bola bola tahu")
             ? `${n} menggunakan tahu sebagai sumber protein nabati yang membantu melengkapi kebutuhan protein harian.`
@@ -205,6 +209,8 @@
                 ? `${n} menyediakan protein hewani dari ayam, dengan sambal tomat hijau sebagai pelengkap cita rasa.`
                 : has(n, "chicken bulgogi")
                   ? `${n} menyediakan protein hewani dari ayam, dipadukan dengan bumbu bulgogi bercita rasa gurih-manis.`
+                  : has(n, "semur telur ceplok")
+                  ? `${n} menyediakan protein hewani dari telur dengan bumbu semur bercita rasa gurih-manis.`
                   : has(n, "telur bulat kecap")
                     ? `${n} menyediakan protein hewani dari telur, dengan kecap sebagai pelengkap cita rasa.`
                   : has(n, "telur")
