@@ -135,7 +135,9 @@
             ? `${n} memadukan sawi putih dan wortel sebagai sumber serat, vitamin, serta mineral.`
             : has(n, "tumis wortel kol")
             ? `${n} memadukan wortel dan kol yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
-            : has(n, "tumis labu siam kacang panjang")
+            : has(n, "tumis labu siam jagung")
+              ? `${n} memadukan labu siam dan jagung sebagai sumber serat, vitamin, serta mineral.`
+              : has(n, "tumis labu siam kacang panjang")
               ? `${n} memadukan labu siam dan kacang panjang sebagai sumber serat, vitamin, serta mineral untuk melengkapi menu harian.`
               : has(n, "tumis wortel pakcoy")
             ? `${n} memadukan wortel dan pakcoy yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
@@ -165,7 +167,9 @@
       tag: "Nabati",
       kicker: "Lauk protein nabati",
       getDesc: (n) =>
-        has(n, "tempe rica rica kemangi")
+        has(n, "tumis tempe bumbu kuning")
+          ? `${n} menggunakan tempe sebagai sumber protein nabati, dimasak dengan bumbu kuning.`
+          : has(n, "tempe rica rica kemangi")
           ? `${n} menggunakan tempe sebagai sumber protein nabati, dipadukan dengan bumbu rica-rica dan kemangi.`
           : has(n, "tempe balado")
           ? `${n} menggunakan tempe sebagai sumber protein nabati, dengan bumbu balado sebagai pelengkap cita rasa.`
@@ -197,7 +201,9 @@
       tag: "Lauk utama",
       kicker: "Lauk utama · Protein hewani",
       getDesc: (n) =>
-        has(n, "udang crispy")
+        has(n, "tongseng daging sapi")
+          ? `${n} menyediakan protein hewani dari daging sapi, dimasak dengan bumbu tongseng yang kaya rempah.`
+          : has(n, "udang crispy")
           ? `${n} menyediakan protein hewani dari udang dengan lapisan crispy sebagai variasi tekstur sajian.`
           : has(n, "udang tumis bawang putih")
           ? `${n} menyediakan protein hewani dari udang, dengan tumisan bawang putih sebagai pelengkap cita rasa.`
