@@ -135,6 +135,8 @@
             ? `${n} memadukan sawi putih dan wortel sebagai sumber serat, vitamin, serta mineral.`
             : has(n, "tumis wortel kol")
             ? `${n} memadukan wortel dan kol yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
+            : has(n, "cah kembang kol buncis")
+            ? `${n} memadukan kembang kol dan buncis sebagai sumber serat, vitamin, serta mineral.`
             : has(n, "tumis wortel sawi putih")
               ? `${n} memadukan wortel dan sawi putih sebagai sumber serat, vitamin, serta mineral.`
               : has(n, "tumis labu siam jagung")
@@ -153,7 +155,9 @@
       getDesc: (n) =>
         has(n, "jeruk siam madu")
           ? `${n} melengkapi asupan buah harian dengan vitamin C, serat, dan cairan.`
-          : has(n, "semangka")
+          : has(n, "kelengkeng")
+            ? `${n} melengkapi asupan buah harian dengan kandungan air, vitamin, dan mineral.`
+            : has(n, "semangka")
             ? `${n} melengkapi asupan buah harian dan memiliki kandungan air yang tinggi untuk mendukung hidrasi.`
             : has(n, "anggur")
               ? `${n} melengkapi asupan buah harian dengan serat, vitamin, dan senyawa antioksidan alami.`
@@ -169,9 +173,11 @@
       tag: "Nabati",
       kicker: "Lauk protein nabati",
       getDesc: (n) =>
-        has(n, "tahu saos padang")
-          ? `${n} menggunakan tahu sebagai sumber protein nabati, disajikan dengan saus Padang bercita rasa gurih dan sedikit pedas.`
-          : has(n, "tumis tempe bumbu kuning")
+        has(n, "tempe mendoan")
+          ? `${n} menggunakan tempe sebagai sumber protein nabati, dengan balutan adonan tipis dan tekstur lembut khas mendoan.`
+          : has(n, "tahu saos padang")
+            ? `${n} menggunakan tahu sebagai sumber protein nabati, disajikan dengan saus Padang bercita rasa gurih dan sedikit pedas.`
+            : has(n, "tumis tempe bumbu kuning")
             ? `${n} menggunakan tempe sebagai sumber protein nabati, dimasak dengan bumbu kuning.`
             : has(n, "tempe rica rica kemangi")
           ? `${n} menggunakan tempe sebagai sumber protein nabati, dipadukan dengan bumbu rica-rica dan kemangi.`
@@ -205,9 +211,11 @@
       tag: "Lauk utama",
       kicker: "Lauk utama · Protein hewani",
       getDesc: (n) =>
-        has(n, "ayam goreng lengkuas")
-          ? `${n} menyediakan protein hewani dari ayam, dengan balutan bumbu lengkuas yang memberi aroma rempah khas.`
-          : has(n, "tongseng daging sapi")
+        has(n, "telur ceplok balado")
+          ? `${n} menyediakan protein hewani dari telur, dipadukan dengan bumbu balado bercita rasa gurih dan pedas.`
+          : has(n, "ayam goreng lengkuas")
+            ? `${n} menyediakan protein hewani dari ayam, dengan balutan bumbu lengkuas yang memberi aroma rempah khas.`
+            : has(n, "tongseng daging sapi")
             ? `${n} menyediakan protein hewani dari daging sapi, dimasak dengan bumbu tongseng yang kaya rempah.`
             : has(n, "udang crispy")
           ? `${n} menyediakan protein hewani dari udang dengan lapisan crispy sebagai variasi tekstur sajian.`
