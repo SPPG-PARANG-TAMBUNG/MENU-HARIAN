@@ -137,6 +137,8 @@
             ? `${n} memadukan wortel dan kol yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
             : has(n, "sayur steam bumbu pecel")
             ? `${n} memadukan kol dan buncis dengan bumbu pecel sebagai pelengkap serat, vitamin, dan mineral.`
+            : has(n, "acar timun wortel")
+            ? `${n} memadukan timun dan wortel sebagai pelengkap sayuran yang menyumbang serat, vitamin, serta mineral.`
             : has(n, "tumis kol buncis")
             ? `${n} memadukan kol dan buncis sebagai sumber serat, vitamin, serta mineral untuk melengkapi sajian harian.`
             : has(n, "cah kembang kol buncis")
@@ -159,7 +161,9 @@
       getDesc: (n) =>
         has(n, "jeruk siam madu")
           ? `${n} melengkapi asupan buah harian dengan vitamin C, serat, dan cairan.`
-          : has(n, "kelengkeng")
+          : has(n, "rambutan")
+            ? `${n} melengkapi asupan buah harian dengan kandungan air, serat, vitamin, dan mineral.`
+            : has(n, "kelengkeng")
             ? `${n} melengkapi asupan buah harian dengan kandungan air, vitamin, dan mineral.`
             : has(n, "semangka")
             ? `${n} melengkapi asupan buah harian dan memiliki kandungan air yang tinggi untuk mendukung hidrasi.`
@@ -177,7 +181,9 @@
       tag: "Nabati",
       kicker: "Lauk protein nabati",
       getDesc: (n) =>
-        has(n, "tempe madu wijen")
+        has(n, "oseng tahu kecap lada hitam")
+          ? `${n} menggunakan tahu sebagai sumber protein nabati, diolah dengan kecap dan lada hitam bercita rasa gurih serta sedikit pedas.`
+          : has(n, "tempe madu wijen")
           ? `${n} menggunakan tempe sebagai sumber protein nabati, dilapisi perpaduan rasa manis madu dan aroma wijen.`
           : has(n, "tempe mendoan")
           ? `${n} menggunakan tempe sebagai sumber protein nabati, dengan balutan adonan tipis dan tekstur lembut khas mendoan.`
@@ -221,6 +227,8 @@
       getDesc: (n) =>
         has(n, "udang tempura")
           ? `${n} menyediakan protein hewani dari udang dengan lapisan tepung renyah khas tempura.`
+          : has(n, "chicken crispy")
+          ? `${n} menyediakan protein hewani dari ayam dengan lapisan tepung renyah sebagai pelengkap sajian.`
           : has(n, "telur bulat bumbu bali")
           ? `${n} menyediakan protein hewani dari telur rebus yang dipadukan dengan bumbu Bali bercita rasa gurih dan kaya rempah.`
           : has(n, "telur ceplok balado")
