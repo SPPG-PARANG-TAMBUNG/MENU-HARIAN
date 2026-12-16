@@ -20,8 +20,8 @@ window.LABEL_DATA = {
 
   serving: {
     // Format machineDate harus TAHUN-BULAN-TANGGAL.
-    machineDate: "2026-12-15",
-    date: "Selasa, 15 Desember 2026",
+    machineDate: "2026-12-16",
+    date: "Rabu, 16 Desember 2026",
   },
 
   // Urutan 5 sekat standar Ompreng SUS304 (bebas ganti nama menu setiap hari):
@@ -32,10 +32,10 @@ window.LABEL_DATA = {
   // Baris 5: Buah / Pencuci Mulut (Cekungan Persegi Tengah Atas)
   menu: [
     { value: "Nasi Putih" },
-    { value: "Telur Bulat Bumbu Bali" },
-    { value: "Tempe Madu Wijen" },
-    { value: "Tumis Kol Buncis" },
-    { value: "Buah Kelengkeng" },
+    { value: "Chicken Crispy" },
+    { value: "Oseng Tahu Kecap Lada Hitam" },
+    { value: "Acar Timun Wortel" },
+    { value: "Buah Rambutan" },
   ],
 
   // Ganti nilai setiap kelompok sesuai perhitungan petugas/ahli gizi.
@@ -44,21 +44,21 @@ window.LABEL_DATA = {
       {
         name: "Porsi Kecil",
         items: [
-          { label: "Energi", value: "496,76", unit: "kkal", highlight: true },
-          { label: "Protein", value: "18,79", unit: "g" },
-          { label: "Karbohidrat", value: "67,93", unit: "g" },
-          { label: "Lemak", value: "17,83", unit: "g" },
-          { label: "Serat", value: "2,44", unit: "g" },
+          { label: "Energi", value: "566,54", unit: "kkal", highlight: true },
+          { label: "Protein", value: "17,62", unit: "g" },
+          { label: "Karbohidrat", value: "74,02", unit: "g" },
+          { label: "Lemak", value: "23,78", unit: "g" },
+          { label: "Serat", value: "1,07", unit: "g" },
         ],
       },
       {
         name: "Porsi Besar",
         items: [
-          { label: "Energi", value: "549,29", unit: "kkal", highlight: true },
-          { label: "Protein", value: "19,96", unit: "g" },
-          { label: "Karbohidrat", value: "79,59", unit: "g" },
-          { label: "Lemak", value: "18,06", unit: "g" },
-          { label: "Serat", value: "2,69", unit: "g" },
+          { label: "Energi", value: "654,77", unit: "kkal", highlight: true },
+          { label: "Protein", value: "20,67", unit: "g" },
+          { label: "Karbohidrat", value: "87,28", unit: "g" },
+          { label: "Lemak", value: "26,52", unit: "g" },
+          { label: "Serat", value: "1,26", unit: "g" },
         ],
       },
     ],
@@ -76,6 +76,6 @@ window.LABEL_DATA = {
     address: "Parang Tambung, Kota Makassar, Sulawesi Selatan",
     instagramLabel: "@sppg.parangtambung",
     instagramUrl: "https://www.instagram.com/sppgparangtambung",
-    lastUpdated: "15 Desember 2026",
+    lastUpdated: "16 Desember 2026",
   },
 };
