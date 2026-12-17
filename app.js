@@ -129,7 +129,9 @@
       tag: "Sayur",
       kicker: "Sayuran & serat",
       getDesc: (n) =>
-        has(n, "tumis sawi putih jagung kembang kol")
+        has(n, "tumis wortel jagung")
+          ? `${n} memadukan wortel dan jagung sebagai pelengkap sayuran yang menyumbang serat, vitamin, serta mineral.`
+          : has(n, "tumis sawi putih jagung kembang kol")
           ? `${n} memadukan sawi putih, jagung, dan kembang kol yang menyumbang serat, vitamin, serta mineral untuk melengkapi sajian harian.`
           : has(n, "cah sawi putih wortel")
             ? `${n} memadukan sawi putih dan wortel sebagai sumber serat, vitamin, serta mineral.`
@@ -181,7 +183,9 @@
       tag: "Nabati",
       kicker: "Lauk protein nabati",
       getDesc: (n) =>
-        has(n, "oseng tahu kecap lada hitam")
+        has(n, "tempe goreng marinasi")
+          ? `${n} menggunakan tempe sebagai sumber protein nabati, dibumbui melalui proses marinasi lalu digoreng.`
+          : has(n, "oseng tahu kecap lada hitam")
           ? `${n} menggunakan tahu sebagai sumber protein nabati, diolah dengan kecap dan lada hitam bercita rasa gurih serta sedikit pedas.`
           : has(n, "tempe madu wijen")
           ? `${n} menggunakan tempe sebagai sumber protein nabati, dilapisi perpaduan rasa manis madu dan aroma wijen.`
@@ -225,7 +229,9 @@
       tag: "Lauk utama",
       kicker: "Lauk utama · Protein hewani",
       getDesc: (n) =>
-        has(n, "udang tempura")
+        has(n, "chicken katsu")
+          ? `${n} menyediakan protein hewani dari ayam dengan balutan tepung roti renyah khas katsu.`
+          : has(n, "udang tempura")
           ? `${n} menyediakan protein hewani dari udang dengan lapisan tepung renyah khas tempura.`
           : has(n, "chicken crispy")
           ? `${n} menyediakan protein hewani dari ayam dengan lapisan tepung renyah sebagai pelengkap sajian.`
